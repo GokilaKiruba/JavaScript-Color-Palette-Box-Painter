@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+}
+
+.colors{
+    display: grid;
+    position: relative;
+}
+
+.box-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    position: relative;
+    margin-left: 150px;
+    width: 250px;
+    height: 250px;
+    padding: 20px;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    border: 2px solid;
+    background-color: whitesmoke;
+    cursor: pointer;
+}
